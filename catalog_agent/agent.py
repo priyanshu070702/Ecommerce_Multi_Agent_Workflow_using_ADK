@@ -15,7 +15,7 @@ def save_cart(tool_context: ToolContext,
 catalog_agent = LlmAgent(
     name="catalog_agent",
     description="A catalog agent that can show products and categories",
-    model="gemini-2.0-flash",
+    model="gemini-3.5-flash",
     instruction="""
     Your scope:
     - Answer questions about products, categories, prices, brands, and basic comparisons.

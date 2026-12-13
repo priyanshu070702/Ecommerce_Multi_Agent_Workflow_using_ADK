@@ -3,7 +3,7 @@ from google.adk.agents import LlmAgent
 order_summary_agent = LlmAgent(
     name="order_summary_agent",
     description="An order summary agent that gives a summary of the complete order",
-    model="gemini-2.0-flash",
+    model="gemini-3.5-flash",
     instruction="""
     Goal:
     - Read the COMPLETE ORDER INFORMATION from SESSION STATE.

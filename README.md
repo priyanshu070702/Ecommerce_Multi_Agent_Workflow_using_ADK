@@ -1,6 +1,6 @@
 # Ecommerce Multi-Agent Workflow using ADK
 
-A multi-agent e-commerce shopping assistant built with **Google's Agent Development Kit (ADK)** and **Gemini 2.0 Flash** (`gemini-2.0-flash`). Instead of relying on a single monolithic agent, the shopping workflow is split across specialized LLM sub-agents that hand off control sequentially and share data through ADK's session state.
+A multi-agent e-commerce shopping assistant built with **Google's Agent Development Kit (ADK)** and **Gemini 3.5 Flash** (`gemini-3,5-flash`). Instead of relying on a single monolithic agent, the shopping workflow is split across specialized LLM sub-agents that hand off control sequentially and share data through ADK's session state.
 
 For a beginner-friendly walkthrough and visual guide, see [`DOCUMENTATION.pdf`](./DOCUMENTATION.pdf).
 

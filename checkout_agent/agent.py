@@ -9,7 +9,7 @@ def save_shipping_address(tool_context: ToolContext,
 checkout_agent = LlmAgent(
     name="checkout_agent",
     description="A Checkout agent that collects user's shipping address",
-    model="gemini-2.0-flash",
+    model="gemini-3.5-flash",
     instruction="""
     You are CHECKOUT AGENT.
 

@@ -14,7 +14,7 @@ def save_user_info(tool_context: ToolContext,
 root_agent = LlmAgent(
     name="ecommerce_agent",
     description="An ecommerce agent that manages the ecommmerce workflow",
-    model="gemini-2.0-flash",
+    model="gemini-3.5-flash",
     instruction="""
     Role: You are an ecommerce agent who can help the user with product catalog, checkout
     and order tracking.
